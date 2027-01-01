@@ -132,16 +132,16 @@ const TimestampConverter = () => {
               <p
                 className={`text-xs uppercase tracking-widest font-medium ${t.subtext}`}
               >
-                Date → Unix Timestamp
+                Unix Timestamp → Date
               </p>
 
               <button
                 type="button"
                 onClick={handleTimestampSample}
                 className={`px-4 py-2 rounded-xl border font-black text-xs uppercase tracking-widest transition-all duration-300 hover:scale-105 active:scale-95 ${
-                   dark
-                     ? "bg-white text-black border-white hover:bg-zinc-200"
-                     : "bg-black text-white border-black hover:bg-zinc-800"
+                  dark
+                    ? "bg-white text-black border-white hover:bg-zinc-200"
+                    : "bg-black text-white border-black hover:bg-zinc-800"
                 }`}
               >
                 Sample
@@ -156,12 +156,12 @@ const TimestampConverter = () => {
                 className={`w-full px-4 py-3 rounded-xl border text-sm ${t.input}`}
               />
               <div className="flex gap-3">
-              <button
-                onClick={handleTimestampConvert}
-                className={`px-5 py-2.5 rounded-xl text-sm font-medium cursor-pointer ${t.button}`}
-              >
-                Convert to Date
-              </button>
+                <button
+                  onClick={handleTimestampConvert}
+                  className={`px-5 py-2.5 rounded-xl text-sm font-medium cursor-pointer ${t.button}`}
+                >
+                  Convert to Date
+                </button>
               </div>
               {convertedDate && (
                 <div
@@ -179,7 +179,7 @@ const TimestampConverter = () => {
               <p
                 className={`text-xs uppercase tracking-widest font-medium ${t.subtext}`}
               >
-                Unix Timestamp → Date
+                Date → Unix Timestamp
               </p>
 
               <button
@@ -187,8 +187,8 @@ const TimestampConverter = () => {
                 onClick={handleDateSample}
                 className={`px-4 py-2 rounded-xl border font-black text-xs uppercase tracking-widest transition-all duration-300 hover:scale-105 active:scale-95 ${
                   dark
-                   ? "bg-white text-black border-white hover:bg-zinc-200"
-                   : "bg-black text-white border-black hover:bg-zinc-800"
+                    ? "bg-white text-black border-white hover:bg-zinc-200"
+                    : "bg-black text-white border-black hover:bg-zinc-800"
                 }`}
               >
                 Sample
